@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.sony-banner {
+    width: 100%;
+    /* height: 36px; */
+    background-color: black;
+
+
+}
+
+.sony-logo {
+    height: 40px;
+    width: 100%;
+    background-image: url("/assets/Sony-Logo-Font.webp");
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.navbar {
+    width: 100%;
+    height: 64px;
+    background-color: white;
+    /* border: 1px solid black; */
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    padding: 0 28px;
+
+}
+
+.navlinks {
+    display: flex;
+    list-style: none;
+    padding: 0 20px;
+
+}
+
+.navbar-logo>img {
+    height: 50px;
+}
+
+.navlinks>li {
+    padding: 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.signin-search-wrapper {
+    margin-left: auto;
+
+}
+
+.signin-search-wrapper > button {
+    background-color: royalblue;
+    padding: 5px 10px;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.hero-banner {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("/assets/banner-ps.jpeg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero-banner > img{
+    height: 130px;
+    margin-top: 280px;
+}
+
+/* about section */
+.about-container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #121314;
+}
+.about-ps{
+    width: 70vw;
+    height: 70vh;
+    border: 2px white;
+    margin: 0 auto;
+    display: flex;
+}
+.ps-content,.video-container{
+    height: 100%;
+    width: 50%;
+    border: 2px solid white;
+    color: white;
+}
+
+/* CEO section */
+
+.ceo-container{
+    height: 70vh;
+    width: 70vw;
+    margin: 100px auto 0 auto;
+    /* border: 2px solid white; */
+    position: relative;
+}
+
+.ceo-image{
+    height: 300px;
+    width: 300px;
+    /* border: 2px solid white; */
+    position: absolute;
+    background-color: aqua;
+    top: 10%;
+    left: 8%;
+    background-image: url("/assets/ceo-img.webp");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.ceo-content{
+    height: 280px;
+    width: 550px;
+    /* border: 2px solid white; */
+    position: absolute;
+    background-color: black;
+    top: 35%;
+    left: 37%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    gap: 25px;
+
+
+}
+.ceo-content > p{
+    font-style: italic;
+    font-size: x-large;
+}
+.ceo-content > .ceo-details{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    
+}
+
+.swiper-slider-content {
+    height: 150px;
+    width: 250px;
+    border: 2px solid white;
+    display: flex;
+
+}
